@@ -1,29 +1,29 @@
 # O que falta no site da Magnum
 
-Gerado pela fábrica de mudanças em 2026-12-22. Nada aqui vai ao ar sem passar pelos cinco critérios de ouro.
+Gerado pela fábrica de mudanças em 2026-12-26. Nada aqui vai ao ar sem passar pelos cinco critérios de ouro.
 
 ## Ouro esperando texto
 - nada
 
 ## Pronto para o próximo lançamento
-- **M172** (criar, `faq`): Vocês emitem nota fiscal em nome da empresa para eu lançar a despesa da frota? — 10 pessoas em 2 dias, nota 7
+- **M171** (melhorar, `faq`): Vocês recuperam o conversor do meu modelo de carro? Existe uma lista ou pergunta direta? — 53 pessoas em 7 dias, nota 7
+- **M188** (melhorar, `faq`): Moro fora de Curitiba: como mando o conversor, quem paga o frete de ida e volta e quanto tempo leva? — 24 pessoas em 2 dias, nota 9
 
 ## Em observação
-- **M023** (melhorar, `blog/sinais-conversor-torque-precisa-retifica/index.html`): Meu sintoma só acontece de manhã, parado ou em baixa velocidade: é o mesmo sinal do conversor? — 319 pessoas em 69 dias, nota 5; sinais: autocomplete, gsc
-- **M049** (corrigir, `blog/cambio-automatico-modo-emergencia/index.html`): A oficina disse que preciso trocar o câmbio inteiro: isso é verdade ou pode ser só o conversor ou uma peça? — 90 pessoas em 45 dias, nota 5; sinais: autocomplete, gsc
-- **M050** (melhorar, `blog/superaquecimento-cambio-automatico/index.html`): Meu câmbio esquentou na estrada: quem tira o conversor e como fica o envio? — 80 pessoas em 38 dias, nota 2; sinais: autocomplete, gsc
-- **M104** (melhorar, `index.html`): Os 2 a 3 dias úteis contam a partir da chegada do conversor ou da minha aprovação do orçamento? — 45 pessoas em 22 dias, nota 3; sinais: autocomplete, gsc
-- **M117** (melhorar, `blog/sinais-conversor-torque-precisa-retifica/index.html`): Com esse sintoma posso continuar dirigindo ou é grave? — 148 pessoas em 35 dias, nota 4; sinais: gsc
-- **M126** (corrigir, `blog/cambio-automatico-modo-emergencia/index.html`): Câmbio preso numa marcha com a luz acesa: vocês consertam o câmbio ou só o conversor, e quanto custa o diagnóstico? — 22 pessoas em 13 dias, nota 4; sinais: autocomplete, gsc
-- **M147** (melhorar, `faq`): Vocês fazem conversor de caminhão e máquina pesada? Isso só aparece no rodapé dos artigos. — 51 pessoas em 12 dias, nota 2; sinais: gsc
-- **M161** (criar, `faq`): Preciso tirar o conversor do câmbio antes de mandar? Quem faz isso e como envio? — 63 pessoas em 6 dias, nota 4; sinais: gsc
-- **M171** (melhorar, `faq`): Vocês recuperam o conversor do meu modelo de carro? Existe uma lista ou pergunta direta? — 21 pessoas em 3 dias, nota 6; sinais: gsc
-- **M176** (melhorar, `index.html`): Quanto custa a retífica e vale mais a pena que um conversor novo? — 10 pessoas em 1 dias, nota 7; sinais: gsc
-- **M177** (criar, `faq`): Quem paga o frete de ida e volta, como embalo o conversor e pra onde despacho? — 14 pessoas em 1 dias, nota 8; sinais: gsc
-- **M178** (melhorar, `index.html`): Quantos dias do dia que mando até voltar pronto, contando a transportadora, e quanto tempo fico sem o carro? — 8 pessoas em 1 dias, nota 6; sinais: gsc
-- **M179** (melhorar, `index.html`): Vocês vendem kit, disco, solenoide ou bomba pro meu câmbio? Como peço e quanto custa? — 6 pessoas em 1 dias, nota 6; sinais: autocomplete, gsc
+- **M023** (melhorar, `blog/sinais-conversor-torque-precisa-retifica/index.html`): Meu sintoma só acontece de manhã, parado ou em baixa velocidade: é o mesmo sinal do conversor? — 343 pessoas em 73 dias, nota 6; sinais: autocomplete, gsc
+- **M049** (corrigir, `blog/cambio-automatico-modo-emergencia/index.html`): A oficina disse que preciso trocar o câmbio inteiro: isso é verdade ou pode ser só o conversor ou uma peça? — 95 pessoas em 48 dias, nota 5; sinais: autocomplete, gsc
+- **M050** (melhorar, `blog/superaquecimento-cambio-automatico/index.html`): Meu câmbio esquentou na estrada: quem tira o conversor e como fica o envio? — 80 pessoas em 38 dias, nota 3; sinais: autocomplete, gsc
+- **M104** (melhorar, `index.html`): Os 2 a 3 dias úteis contam a partir da chegada do conversor ou da minha aprovação do orçamento? — 56 pessoas em 25 dias, nota 4; sinais: autocomplete, gsc
+- **M117** (melhorar, `blog/sinais-conversor-torque-precisa-retifica/index.html`): Com esse sintoma posso continuar dirigindo ou é grave? — 169 pessoas em 39 dias, nota 4; sinais: gsc
+- **M126** (corrigir, `blog/cambio-automatico-modo-emergencia/index.html`): Câmbio preso numa marcha com a luz acesa: vocês consertam o câmbio ou só o conversor, e quanto custa o diagnóstico? — 28 pessoas em 16 dias, nota 5; sinais: autocomplete, gsc
+- **M147** (melhorar, `faq`): Vocês fazem conversor de caminhão e máquina pesada? Isso só aparece no rodapé dos artigos. — 65 pessoas em 16 dias, nota 3; sinais: gsc
+- **M183** (corrigir, `blog/codigo-p0740-conversor-torque/index.html`): Isso é o conversor ou pode ser outra coisa, como fluido, solenoide ou válvula? Como descubro e qual mecânico procuro? — 27 pessoas em 3 dias, nota 3; sinais: autocomplete, gsc
+- **M193** (criar, `faq`): Quanto fica a retífica do conversor, e se eu não aprovar o orçamento pago alguma coisa? — 8 pessoas em 1 dias, nota 8; sinais: gsc
+- **M194** (melhorar, `blog/sinais-conversor-torque-precisa-retifica/index.html`): Vale mais a pena retificar ou trocar por um novo, e o conversor travado tem conserto? — 4 pessoas em 1 dias, nota 3; sinais: autocomplete, gsc
+- **M196** (criar, `faq`): Preciso levar o carro ou só o conversor? Quem tira o conversor do câmbio? — 3 pessoas em 1 dias, nota 2; sinais: gsc
 
 ## Publicado
+- 2026-12-22 **M172** (criar): faq → https://www.magnumtorque.com.br/
 - 2026-11-30 **M125** (corrigir): blog/codigo-p0740-conversor-torque/index.html → https://www.magnumtorque.com.br/blog/codigo-p0740-conversor-torque/
 - 2026-11-19 **M090** (corrigir): blog/cambio-automatico-tremendo-shudder/index.html → https://www.magnumtorque.com.br/blog/cambio-automatico-tremendo-shudder/
 - 2026-10-30 **M036** (corrigir): blog/teste-pressao-cambio-automatico/index.html → https://www.magnumtorque.com.br/blog/search-index.json — medição: sem_dados
@@ -299,6 +299,7 @@ Como resolver: o item é do tipo "melhorar", então reescreva a pergunta existen
 
 Uma opção, se quiser: em vez de criar um item novo, ponha a frase do frete no fim da resposta de #faq-atendimento-nacional ("Vocês atendem apenas Curitiba ou todo o Brasil?"), que é onde a dúvida aparece. Nesse caso, atualize também o JSON-LD da mesma pergunta (index.html, perto da linha 999). Se mantiver o item separado, tudo bem, desde que corrija os pontos 1 a 3 e mantenha faq_resposta igual ao texto do HTML.
 - **M160** (não afirmável): Como embalo o conversor para a transportadora, preciso drenar o óleo, mando só a peça e vai algum documento junto? — Ajudaria quem já tem o conversor na mão, mas faltam fatos do dono: como embalar, se é preciso drenar o óleo e o que vai junto com a peça; a nota fiscal no CNPJ do cliente não responde nada disso.
+- **M161** (já existe): Preciso tirar o conversor do câmbio antes de mandar? Quem faz isso e como envio? — cética: já existe: index.html:806 (#faq-cambio-inteiro-ou-conversor): "Mande só o conversor de torque, já retirado do câmbio por um mecânico especializado em transmissão automática."; index.html:726 (#faq-como-funciona): "A peça chega em mãos, em Curitiba, ou por transportadora de qualquer estado."
 - **M162** (não afirmável): A garantia de 6 meses cobre o quê, o que fica de fora e como eu aciono? — O site só diz que a garantia é de 6 meses; o que ela cobre, o que fica de fora e como acionar são fatos novos que o Leonardo teria de confirmar.
 - **M163** (já existe): A avaliação é paga? Se o conversor não tiver conserto, eu pago alguma coisa? — cética: já existe: index.html (cartão de serviço "Orçamento Rápido"): "Avaliação técnica gratuita"
 - **M164** (não afirmável): Como mando o conversor de outra cidade: como embalar, quem paga o frete de ida e volta, tem seguro? — O frete agora pode ser respondido (sempre por conta do cliente), mas faltam fatos do dono sobre como embalar o conversor e se o envio tem seguro.
@@ -321,6 +322,60 @@ Manter como estão a lista de dados, o aviso de que o site não traz lista por m
 - **M173** (não afirmável): Esse sintoma ou código é do conversor ou do câmbio? Quem diagnostica antes, e onde acho um mecânico de transmissão? — O CTA da página já diz que o primeiro passo é o mecânico de transmissão e que a Magnum só faz o conversor; a parte sem resposta é 'onde acho um mecânico', e falta o dono confirmar se a Magnum indica algum (quem ainda convida para diagnóstico pelo WhatsApp é o artigo do teste de stall, não este).
 - **M174** (não afirmável): Vocês vendem a peça para o meu câmbio? Como confiro se serve, e qual preço e prazo? — Peças é linha de negócio e o pedido é legítimo, mas falta o dono confirmar se vende avulso para dono de veículo, como se confere a compatibilidade e o prazo de entrega. Sem isso, só dá para dizer 'consulte pelo WhatsApp informando o modelo' e que o frete é do cliente.
 - **M175** (não afirmável): A garantia de 6 meses cobre o quê, vale se instalar em outra oficina e como aciono? — O site só diz '6 meses de garantia'. O que ela cobre, se vale com instalação em outra oficina e como acionar são fatos novos que o dono precisaria confirmar.
+- **M176** (texto reprovado): Quanto custa a retífica e vale mais a pena que um conversor novo? — editora mandou reescrever 2 vezes: Falta pouco. Os fatos conferem: 40-60% e desempenho equivalente (index.html:790), orçamento em 1 a 2 dias úteis e avaliação gratuita (726), conversor já retirado pelo mecânico (806) e frete igual ao fato confirmado pelo dono. Substituir a pergunta existente, com o mesmo id, também está certo. Há um ajuste de conteúdo e dois de redação.
+
+1) A segunda metade da pergunta, "vale mais a pena que um conversor novo?", fica sem resposta direta. O texto diz "se não fizer sentido retificar, a gente diz", mas não diz quando isso acontece. O site já tem o critério, no artigo do próprio link (blog/sinais-conversor-torque-precisa-retifica/index.html:348): "A retífica só não compensa quando o corpo do conversor está estruturalmente comprometido (fissuras, empeno severo), o que acontece em menos de 5% dos casos que chegam aqui." Coloque essa frase, com essas palavras, logo depois de "desempenho equivalente". A home não traz essa informação em lugar nenhum. Sem ela, tudo o que o texto acrescenta já está, quase com as mesmas palavras, nas perguntas vizinhas (726, 806 e 814). A releitura já derrubou M142 e M169 por não dizerem se compensa.
+
+2) "O valor do seu conversor vem no orçamento" pode ser lido como quanto vale a peça. Escreva: "O valor da retífica vem no orçamento, em 1 a 2 dias úteis depois que o conversor chega à Magnum Torque, já retirado do câmbio por um mecânico especializado em transmissão automática." O site usa o nome completo, "Magnum Torque".
+
+3) A frase da técnica exclusiva ficou solta depois do frete. Suba para logo depois do critério do item 1, sem mudar nenhuma palavra, porque é um dos diferenciais que o dono quer como estão escritos.
+
+O resto fica como está: a pergunta, a frase da avaliação gratuita, a frase do frete, o link único no fim e a faq_resposta igual ao HTML sem a tag. Não acrescente faixa em reais nem "depende do modelo e do estado", que aparece no motivo_proposta e o site não afirma.
+- **M177** (não afirmável): Quem paga o frete de ida e volta, como embalo o conversor e pra onde despacho? — É o leitor mais valioso da fila, com a peça pronta para despachar; frete (sempre por conta do cliente) e endereço já dão para responder, mas falta o dono dizer como o conversor deve vir embalado, que o site não diz em lugar nenhum.
+- **M178** (texto reprovado): Quantos dias do dia que mando até voltar pronto, contando a transportadora, e quanto tempo fico sem o carro? — releitura 0/10: Não sei o total de dias do envio até o carro voltar pronto, porque o texto não diz quantos dias a transportadora leva nos dois trechos nem quantos dias o mecânico leva para recolocar o conversor. Também não diz quanto tempo o carro fica parado.; Não sei o total de dias úteis do envio até a volta, po
+- **M179** (texto reprovado): Vocês vendem kit, disco, solenoide ou bomba pro meu câmbio? Como peço e quanto custa? — editora mandou reescrever 2 vezes: O item vale e os fatos conferem. Kits, discos e bombas estão em index.html:486-503 e :766, o frete é fato confirmado pelo dono e a orientação sobre o mecânico segue index.html:806. O texto também não promete que existe a peça para o câmbio do leitor. Faltam quatro ajustes de redação, todos possíveis sem fato novo:
+
+1) Tirar o "Sim,". O título é "Como pedir uma peça para o seu câmbio", que não é uma pergunta. Na página, o "Sim" fica respondendo a nada.
+
+2) Refazer o parágrafo do solenoide. Na home ele aparece sem contexto e aponta uma falta na lista para quem nem procurava solenoide. Além disso, "no mesmo contato" vem antes de qualquer contato ser citado. Vira uma frase curta, depois dos dados a informar. Continue sem dizer que a Magnum vende nem que não vende solenoide, porque o site não afirma nenhuma das duas coisas.
+
+3) Escrever o número: "WhatsApp (41) 3503-6828", como em index.html:782. Nessa seção o link sai sem cor e sem sublinhado (css/style.css:9, e .parts não tem regra própria para link). O leitor veria só a palavra "WhatsApp", sem número e sem perceber que é link. A lista também sairia sem marcador (css/style.css:10), então troque por uma frase corrida. Os parágrafos sairiam colados (css/style.css:2): avise no comentário do HTML que o bloco precisa de espaçamento na montagem.
+
+4) Juntar os dois pedidos de cotação (primeiro e terceiro parágrafos) e trocar "Peça a cotação" por "Solicite a cotação". Ao lado de "a peça", o verbo se confunde com o substantivo, e o botão logo abaixo já diz "Solicitar Cotação de Peças". Diga também onde pôr os dados no formulário, que é o motivo do item: ele não tem campo de câmbio nem de peça, e o campo Mensagem pede para descrever o conversor (index.html:947 e :959).
+
+Sugestão, com o mesmo h3 e no mesmo lugar:
+
+"A Magnum Torque vende kits de reparo, discos e bombas para transmissão automática. Para saber se há a peça para o seu câmbio, solicite a cotação pelo WhatsApp (41) 3503-6828, pelo e-mail contato@magnumtorque.com.br ou pelo formulário, com o assunto Orçamento.
+
+Na mensagem, informe a marca e o modelo do veículo, o modelo do câmbio automático e a peça que você procura. Se ela não está entre as peças acima, como um solenoide, pergunte do mesmo jeito. O preço vem na cotação, e o frete é sempre por conta do cliente.
+
+Se você não sabe de qual peça precisa, procure um mecânico especializado em transmissão automática. A Magnum Torque não diagnostica nem desmonta câmbio."
+
+Não acrescente prazo de resposta da cotação, estoque, prazo de entrega nem garantia de peça vendida: nada disso está no site para peças nem nos fatos confirmados pelo dono.
+- **M180** (não afirmável): A garantia de 6 meses cobre o quê, o que a anula e como aciono? — Garantia pesa na decisão da oficina, mas o site só diz '6 meses': faltam os termos do dono, ou seja, o que cobre, o que anula e como acionar.
+- **M181** (não afirmável): A home fala de zumbido em ponto morto, mas o artigo só fala de zumbido ao acelerar: qual vale? — A contradição é real e a própria FAQ manda o leitor para o artigo que diz outra coisa, mas o site afirma as duas: falta a equipe técnica confirmar quando o zumbido do conversor aparece, e corrigir na home é reescrever frase do topo e da FAQ em página protegida.
+- **M182** (texto reprovado): Quanto custa, mais ou menos, retificar o conversor? Dá uma faixa antes de eu tirar a peça? — editora: não entra: Reescrever não resolve, porque falta um fato que só o Leonardo pode dar.
+
+1) A única informação nova do texto é "O valor depende do modelo do conversor e do estado da peça". Procurei na home e nos artigos do blog, e o site não diz isso em nenhum lugar. Também não está nos fatos confirmados pelo dono. A frase veio do motivo_proposta, que não serve de fonte.
+
+2) Sem essa frase, o resto repete a própria página: orçamento em 1 a 2 dias úteis e avaliação "gratuita e sem compromisso" (index.html:726), "custa em média 40-60% menos que um conversor novo" (index.html:790), orçamento com o conversor em mãos (index.html:806) e como pedir (index.html:782).
+
+3) A pergunta_raiz tem duas partes. A segunda, "Dá uma faixa antes de eu tirar a peça?", foi cortada da faq_pergunta e ficou sem resposta. O site não diz se a Magnum passa alguma estimativa antes de receber o conversor, então tanto o sim quanto o não seriam inventados. É o mesmo problema que barrou o M007 e o M143.
+
+Em docs/o-que-falta.md contei 16 itens anteriores sobre o preço da retífica, e nenhum foi publicado. O M169 chegou à releitura e levou 0/10 porque "não diz quanto custa a retífica".
+
+Perguntas para o Leonardo: quando alguém pergunta o preço antes de tirar o conversor do câmbio, a Magnum passa uma faixa de valor? Se passa, qual é a faixa, ou o que a pessoa precisa informar para receber uma? O valor depende mesmo do modelo e do estado da peça?
+
+Com a resposta, mesmo que seja "não passamos", o item pode voltar, e dá para escrever uma FAQ curta que responda à pergunta inteira.
+- **M184** (não afirmável): A garantia de 6 meses cobre o quê? Vale se outra oficina remontar o câmbio? Quem paga o frete se der problema? — Pesa na decisão da oficina, mas o site só afirma os 6 meses, a lavagem do trocador na instalação e o frete por conta do cliente; faltaria o dono dizer o que a garantia cobre e exclui, desde quando conta, se vale com montagem por outra oficina e como acionar.
+- **M185** (não afirmável): Vocês têm bomba de óleo, kit de reparo ou disco para o meu câmbio? Vendem a quem não é oficina? Como peço? — Ajuda a venda de peças, porque a home as oferece sem dizer o que informar na cotação, mas falta o dono confirmar se vende a quem não é oficina; cortando essa parte, o resto já dá para responder hoje.
+- **M186** (não afirmável): Compensa retificar ou comprar um novo? Se o meu conversor não tiver jeito, vocês me avisam antes de cobrar? Vendem conversor novo? — Retificar ou comprar novo já está na FAQ, e o aviso quando não compensa já está em "Como funciona o processo"; juntar os dois ajuda um pouco, mas falta o dono confirmar se a Magnum vende conversor novo.
+- **M187** (não afirmável): Vocês têm kit, disco ou bomba pro meu câmbio modelo X? O que mando pra cotar e quanto tempo leva? — Interessa à oficina que compra peça, mas o site não diz quais dados mandar para cotar peça nem o prazo da cotação e do envio (o de 1 a 2 dias úteis é do orçamento do conversor), e o dono teria de confirmar os dois.
+- **M189** (não afirmável): A garantia cobre só o conversor? Se o problema voltar, como aciono e quem paga o frete? — Garantia pesa na decisão da oficina, mas o site só diz 6 meses; falta o dono confirmar o que ela cobre e o que não cobre, como acionar e se o frete por conta do cliente vale também nesse caso.
+- **M190** (não afirmável): Tenho várias vans: vocês atendem frota, com prazo combinado e nota no CNPJ da empresa? — A nota no CNPJ da empresa já está na FAQ da home, com a palavra frota na pergunta; prazo combinado ou condição para vários conversores é fato novo que o dono precisaria confirmar.
+- **M191** (não afirmável): A FAQ diz que zumbido em ponto morto é sinal de conversor, mas o artigo fala só de zumbido na aceleração: qual vale? — A contradição é real (a home cita zumbido em ponto morto na abertura e na FAQ, e o artigo diz que o ruído acompanha a aceleração e some ao tirar o pé), mas falta o dono dizer em que condição o ruído do conversor aparece, e o conserto exige reescrever trecho de página protegida.
+- **M192** (não afirmável): A garantia de 6 meses cobre o quê, conta a partir de quando e o que acontece se o conversor voltar com problema? — Pesa na decisão de quem vai contratar, mas o site só diz 6 meses de garantia; faltam do dono o que ela cobre, a partir de quando conta e como acionar se o conversor voltar com problema.
+- **M195** (não afirmável): Vocês vendem bomba de óleo e kit de peças avulsos para o meu câmbio, com preço, prazo e garantia? — Venda de peças é parte do negócio e a FAQ atual não explica como pedir cotação, mas faltam do dono a garantia e o prazo de envio da peça vendida avulsa, já que os 6 meses publicados valem para os serviços.
 
 ## Custo
-Últimos 7 dias com rodada: US$ 12.69 no total (hoje: US$ 3.84)
+Últimos 7 dias com rodada: US$ 23.11 no total (hoje: US$ 3.75)
